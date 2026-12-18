@@ -179,7 +179,7 @@ p { margin: 0; }
 .foot-links a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; }
 .foot-langs a { display: inline-block; padding: 11px 2px; }
 .foot-langs a[aria-current] { color: #F0A9C1; }
-.foot-note, .foot-date { color: #B9AEB7; font-size: 13px; max-width: 60em; }
+.foot-note, .foot-date, .foot-copy { color: #B9AEB7; font-size: 13px; max-width: 60em; }
 
 /* product page */
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; padding: 8px 0 6px; font-size: 14px; color: var(--muted); }
