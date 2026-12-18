@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://db-uzb.github.io/sitemap.xml
